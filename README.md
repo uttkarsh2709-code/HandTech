@@ -1,10 +1,10 @@
-# Hand Gesture Reader - Interactive Teaching Tool 🖐️🎨
+# Hand Gesture Reader - Interactive Teaching Tool 
 
 A real-time hand gesture recognition system using OpenCV and MediaPipe, designed specifically for teaching and presentations. This tool combines gesture recognition with a virtual drawing canvas, making it perfect for interactive teaching sessions, virtual whiteboards, and hands-free presentations.
 
 ## Features
 
-### 🖐️ **Gesture Recognition Mode**
+### **Gesture Recognition Mode**
 - **Real-time Hand Detection**: Detects and tracks hands using MediaPipe
 - **Multiple Gesture Recognition**: Recognizes 10+ gestures including:
   - Numbers 0-5 with fingers
@@ -18,7 +18,7 @@ A real-time hand gesture recognition system using OpenCV and MediaPipe, designed
 - **Live Feedback**: Shows finger status (up/down) for each finger
 - **Hand Distance Calculation**: Displays hand size/distance from camera
 
-### 🎨 **Virtual Drawing Mode**
+**Virtual Drawing Mode**
 - **Free-hand Drawing**: Draw smooth lines with single index finger
 - **7 Color Palette**: Green, Blue, Red, Yellow, White, Purple, Orange
 - **Easy Selection System**: 
@@ -36,7 +36,7 @@ A real-time hand gesture recognition system using OpenCV and MediaPipe, designed
   - Real-time preview while drawing
 - **Adjustable Brush Size**: Increase/decrease with +/- keys (1-25 pixels)
 
-### ⌨️ **Interactive Controls**
+### **Interactive Controls**
 - **Keyboard Shortcuts**:
   - `D`: Toggle drawing mode
   - `C`: Clear canvas
@@ -49,12 +49,12 @@ A real-time hand gesture recognition system using OpenCV and MediaPipe, designed
   - `Q` or `ESC`: Quit application
 
 - **Finger Gestures** (in drawing mode):
-  - ☝️ **Index finger only**: Free-hand drawing or precise erasing
-  - ✌️ **Index + Middle fingers**: Shape drawing mode
-  - ✌️ **Peace sign**: Toggle eraser mode (gesture shortcut)
-  - 🖐️ **Open palm**: Clear canvas (gesture shortcut)
+  -  **Index finger only**: Free-hand drawing or precise erasing
+  -  **Index + Middle fingers**: Shape drawing mode
+  -  **Peace sign**: Toggle eraser mode (gesture shortcut)
+  -  **Open palm**: Clear canvas (gesture shortcut)
 
-### 📊 **UI Features**
+###  **UI Features**
 - Real-time FPS counter
 - Mode indicators (Gesture/Drawing)
 - Status displays (eraser, shape mode, brush size)
@@ -112,8 +112,8 @@ python hand_gesture_reader.py
      - **Circle**: Click shape, set center, move out for radius, release
      - **Rectangle**: Click shape, set corner, drag to opposite corner, release
    - Use gesture shortcuts:
-     - ✌️ Peace sign toggles eraser
-     - 🖐️ Open palm clears canvas
+     - Peace sign toggles eraser
+     -  Open palm clears canvas
 
 4. **Keyboard Controls**:
    - `D`: Switch between drawing and gesture modes
@@ -189,12 +189,12 @@ python gesture_trainer.py
 
 This tool is perfect for:
 
-- 📚 **Online Teaching**: Recognize gestures during virtual classes
-- 🎓 **Presentations**: Interactive demonstrations
-- 🧮 **Math Classes**: Show numbers with hands
-- 🗣️ **Sign Language**: Basic gesture communication
-- 🎮 **Interactive Learning**: Gamified lessons
-- 👥 **Group Activities**: Gesture-based responses
+- **Online Teaching**: Recognize gestures during virtual classes
+-  **Presentations**: Interactive demonstrations
+-  **Math Classes**: Show numbers with hands
+-  **Sign Language**: Basic gesture communication
+-  **Interactive Learning**: Gamified lessons
+-  **Group Activities**: Gesture-based responses
 
 ## Technical Details
 
@@ -332,9 +332,9 @@ Hand gesture/
 
 | Gesture | Action |
 |---------|--------|
-| ✌️ Peace Sign | Toggle Eraser Mode |
-| 🖐️ Open Palm | Clear Canvas |
-| ☝️ Index Finger Only | Draw/Erase |
+| Peace Sign | Toggle Eraser Mode |
+|  Open Palm | Clear Canvas |
+|  Index Finger Only | Draw/Erase |
 
 ## Use Cases
 
@@ -391,7 +391,7 @@ Built with:
 
 ---
 
-**Happy Teaching! 👋🎨**
+**Happy Teaching!**
 
 Made for educators, presenters, and anyone who wants to make their sessions more interactive and engaging through gesture-based controls and virtual drawing.
 
